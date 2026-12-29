@@ -43,6 +43,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Evaluate Whether Retrieval Found the Expected Evidence](https://www.tensortonic.com/projects/rag-agent/rag-recall-at-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Most Relevant Chunks](https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Dispatch a Tool Call](https://www.tensortonic.com/projects/react-agent/react-dispatch-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Parse a ReAct Step](https://www.tensortonic.com/projects/react-agent/react-parse-step?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Scaled Dot-Product Attention](https://www.tensortonic.com/research/transformer/transformers-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement scaled dot-product attention in PyTorch using query-key scores, softmax weights, and value aggregation. |
 | [Embedding Layer](https://www.tensortonic.com/research/transformer/transformers-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create PyTorch token embeddings and scale each lookup by the square root of the Transformer model dimension. |
